@@ -28,6 +28,8 @@ ws.close()
 ```
 
 ## Supported Commands
+_Note: At this time, Telsim does not support mission pads._
+
 |Command     |Description    |
 |------------|---------------|
 |reset       |Returns copter to the origin (0,0,0) facing north (0,0,-1) with a velocity of 0.|
