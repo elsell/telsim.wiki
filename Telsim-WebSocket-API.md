@@ -7,7 +7,17 @@ Telsim accepts commands via a [WebSocket](https://developer.mozilla.org/en-US/do
 ## Usage
 
 To send a command to Telsim, open a WebSocket on Telsim's port (Default: 9990) and send a command. Supported commands are listed below.
-_Example Code Will Be Placed Here_
+
+### Sending a Command with Python 3
+`$ npm install websocket_client`
+
+```python
+from websocket import create_connection
+
+ws = create_connection("ws://localhost:9990")
+ws.send("message")
+ws.close()
+```
 
 ## Supported Commands
 |Command     |Description    |
