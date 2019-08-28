@@ -1,3 +1,2 @@
-Welcome to the Telsim wiki!
-
-This site will contain Telsim documentation.
+# Documentation
+* [WebSocket API](https://github.com/elsell/telsim/wiki/Telsim-WebSocket-API)
