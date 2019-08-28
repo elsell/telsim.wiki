@@ -31,8 +31,8 @@ ws.close()
 _Note: At this time, Telsim does not support mission pads._
 
 
-|Command     |Description    |Implemented|
-|------------|------------------------------------------------------------------------------------|-----------|
+|Command     |Description                                                                         |Implemented|
+|------------|------------------------------------------------------------------------------------|----------:|
 |land        |Automatically land.                                                                 | NO        |
 |emergency   |Stop motors immediately                                                             | NO        |
 |up x        |Ascend to `x` cm. `x` = [20-500]                                                    | NO        |
