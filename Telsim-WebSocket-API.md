@@ -1,4 +1,4 @@
-# Overview
+## Overview
 
 Telsim aims to emulate the behavior of the Tello quadcopter as faithfully as possible. This includes accepting the same command syntax as the Tello quadcopter. Supported commands are listed below. Support for advanced features will increase with time. 
 
