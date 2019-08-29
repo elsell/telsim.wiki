@@ -35,12 +35,12 @@ _Note: At this time, Telsim does not support mission pads._
 |------------|------------------------------------------------------------------------------------|----------:|
 |land        |Automatically land.                                                                 | NO        |
 |emergency   |Stop motors immediately                                                             | NO        |
-|up x        |Ascend to `x` cm. `x` = [20-500]                                                    | NO        |
-|down x      |Descend to `x` cm. `x` = [20-500]                                                   | NO        |
-|left x      |Fly left for `x` cm. `x` = [20-500]                                                 | NO        |
-|right x     |Fly right for `x` cm. `x` = [20-500]                                                | NO        |
-|forward x   |Fly forward for `x` cm. `x` = [20-500]                                              | NO        |
-|back x      |Fly backward for `x` cm. `x` = [20-500]                                             | NO        |
+|up x        |Ascend to `x` cm. `x` = [20-500]                                                    | YES       |
+|down x      |Descend to `x` cm. `x` = [20-500]                                                   | YES       |
+|left x      |Fly left for `x` cm. `x` = [20-500]                                                 | YES       |
+|right x     |Fly right for `x` cm. `x` = [20-500]                                                | YES       |
+|forward x   |Fly forward for `x` cm. `x` = [20-500]                                              | YES       |
+|back x      |Fly backward for `x` cm. `x` = [20-500]                                             | YES       |
 |cw x        |Rotate `x` degrees clockwise. `x` = [1-360]                                         | NO        |
 |ccw x       |Rotate `x` degrees counterclockwise. `x` = [1-360]                                  | NO        |
 |flip x      |Flip in `x` direction. `l: left r: right f: forward b: back`                        | NO        |
