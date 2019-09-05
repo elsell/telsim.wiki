@@ -10,7 +10,7 @@ To send a command to Telsim, open a WebSocket on Telsim's port (Default: 9990) a
 
 ### Sending a Command with Python 3
 ```
-$ npm install websocket_client
+$ python3 -m pip install websocket_client
 ```
 
 ```python
